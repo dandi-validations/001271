@@ -1,0 +1,85 @@
+'@context': https://raw.githubusercontent.com/dandi/schema/master/releases/0.6.8/context.json
+about: []
+access:
+- schemaKey: AccessRequirements
+  status: dandi:OpenAccess
+assetsSummary:
+  numberOfBytes: 0
+  numberOfFiles: 0
+  schemaKey: AssetsSummary
+citation: Silkuniene, Giedre; Kim, Vitalii; Semenov, Iurii; Pakhomov, Andrei (2025)
+  Tetrodotoxin Blockade of Sodium Channels Abolishes Action Potential Formation During
+  Intense Sinewave Stimulation (Version draft) [Data set]. DANDI Archive. https://dandiarchive.org/dandiset/001271/draft
+contributor:
+- affiliation: []
+  email: giedre.silkuniene@gmail.com
+  identifier: 0000-0001-8436-9718
+  includeInCitation: true
+  name: Silkuniene, Giedre
+  roleName:
+  - dcite:ContactPerson
+  schemaKey: Person
+- identifier: 0000-0003-0699-5582
+  includeInCitation: true
+  name: Kim, Vitalii
+  schemaKey: Person
+- identifier: 0000-0002-0302-1355
+  includeInCitation: true
+  name: Semenov, Iurii
+  schemaKey: Person
+- identifier: 0000-0003-3816-3860
+  includeInCitation: true
+  name: Pakhomov, Andrei
+  roleName:
+  - dcite:ProjectLeader
+  schemaKey: Person
+- awardNumber: 5R21EY034803
+  identifier: https://ror.org/01cwqze88
+  includeInCitation: false
+  name: National Institutes of Health
+  roleName:
+  - dcite:Funder
+  schemaKey: Organization
+- awardNumber: 1R21EY034258
+  name: National Institutes of Health
+  roleName:
+  - dcite:Funder
+  schemaKey: Organization
+dateCreated: '2024-12-04T14:34:50.556074+00:00'
+description: 'This dataset explores whether blocking sodium channels with tetrodotoxin
+  (TTX) can prevent action potential formation during intense sinewave stimulation.
+  Applying 1 µM TTX suppressed action potentials, as expected, and completely prevented
+  sustained depolarization. This study was partially supported by the NIH Brain Initiative
+  (NEI R21EY034803).
+
+
+  '
+ethicsApproval: []
+id: DANDI:001271/draft
+identifier: DANDI:001271
+license:
+- spdx:CC-BY-4.0
+manifestLocation:
+- https://api.dandiarchive.org/api/dandisets/001271/versions/draft/assets/
+name: Tetrodotoxin Blockade of Sodium Channels Abolishes Action Potential Formation
+  During Intense Sinewave Stimulation
+relatedResource:
+- identifier: doi.org/10.1016/j.xcrp.2025.102660
+  name: Excitation and polarization of isolated neurons by high-frequency sine waves
+    in the context of temporal interference stimulation
+  relation: dcite:IsPublishedIn
+  resourceType: dcite:JournalArticle
+  schemaKey: Resource
+  url: https://doi.org/10.1016/j.xcrp.2025.102660
+repository: https://dandiarchive.org
+schemaKey: Dandiset
+schemaVersion: 0.6.8
+url: https://dandiarchive.org/dandiset/001271/draft
+version: draft
+wasGeneratedBy:
+- identifier: 5R21EY034803
+  name: Next Gen Temporal Interference Stimulation Non-Invasive Neuromodulation
+  schemaKey: Project
+- identifier: 1R21EY034258
+  name: Targeted Neuromodulation by Nanosecond Pulsed Electric Fields
+  schemaKey: Project
