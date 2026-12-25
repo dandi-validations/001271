@@ -1,0 +1,8 @@
+--- Validation Summary ---
+Total issues: 287
+By severity:
+  INFO: 287
+By validator:
+  dandi: 287
+By standard:
+  DANDI-LAYOUT: 287
